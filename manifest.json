@@ -1,0 +1,23 @@
+{
+  "schemaVersion": 1,
+  "id": "johnmiltonian.mta-transit",
+  "name": "MTA Transit",
+  "version": "1.1.1",
+  "author": "JohnMiltonian",
+  "description": "Plan NYC MTA journeys and check live subway, bus, LIRR and Metro-North information.",
+  "kinds": [
+    "bar-widget"
+  ],
+  "entryPoints": {
+    "barWidget": "TransitWidget.qml"
+  },
+  "barWidget": {
+    "displayName": "MTA Transit",
+    "description": "Trip planning and live arrivals",
+    "category": "Travel",
+    "allowMultiple": false,
+    "defaultSection": "right"
+  },
+  "license": "MIT",
+  "homepage": "https://github.com/John-Miltonian/mta-transit"
+}

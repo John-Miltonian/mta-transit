@@ -1,0 +1,16 @@
+MTA Transit is licensed under MIT, except for the following upstream material.
+
+gtfs-realtime.proto and the corresponding generated gtfs_realtime_pb2.py:
+Copyright 2015 The GTFS Specifications Authors.
+Licensed under the Apache License, Version 2.0; see LICENSES/Apache-2.0.txt.
+Source: https://github.com/google/transit/tree/master/gtfs-realtime
+The generated Python binding was produced using protoc 7.36.1.
+
+MTA data is downloaded separately and is not included in this distribution.
+Data source and terms: https://www.mta.info/developers
+
+OMTArchy provided visual inspiration for route badges and arrival boards.
+https://github.com/Solicited-Tirade/OMTArchy
+No OMTArchy source code is included in this distribution.
+
+MTA Transit is independent software and is not affiliated with or endorsed by MTA.

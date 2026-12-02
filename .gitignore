@@ -1,0 +1,15 @@
+__pycache__/
+*.py[cod]
+.venv/
+.ruff_cache/
+dist/
+*.sqlite*
+*.download
+*.tmp
+.env
+settings.json
+pins.json
+journeys.json
+bar.json
+network-*.json
+route-stops.json
